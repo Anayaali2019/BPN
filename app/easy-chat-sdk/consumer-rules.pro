@@ -1,0 +1,9 @@
+-keep class com.CROWPRODUCTION.chatlibrary.models.** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.callbacks.** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.ChatSDK { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.ChatSDKConfig** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.ChatThemeConfig** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.ChatFeatureConfig** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.FirestoreUserSchema** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.AdminChatConfig** { *; }
+-keep class com.CROWPRODUCTION.chatlibrary.NotificationConfig** { *; }

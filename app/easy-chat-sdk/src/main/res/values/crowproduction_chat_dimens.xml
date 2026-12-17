@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="crowproduction_chat_dimen_avatar_size">46dp</dimen>
+    <dimen name="crowproduction_chat_dimen_avatar_small">36dp</dimen>
+    <dimen name="crowproduction_chat_dimen_avatar_large">88dp</dimen>
+    <dimen name="crowproduction_chat_dimen_bubble_radius">14dp</dimen>
+    <dimen name="crowproduction_chat_dimen_spacing_xs">4dp</dimen>
+    <dimen name="crowproduction_chat_dimen_spacing_sm">8dp</dimen>
+    <dimen name="crowproduction_chat_dimen_spacing_md">12dp</dimen>
+    <dimen name="crowproduction_chat_dimen_spacing_lg">16dp</dimen>
+    <dimen name="crowproduction_chat_dimen_text_title">16sp</dimen>
+    <dimen name="crowproduction_chat_dimen_text_body">15sp</dimen>
+    <dimen name="crowproduction_chat_dimen_text_caption">12sp</dimen>
+    <dimen name="crowproduction_chat_dimen_text_micro">11sp</dimen>
+</resources>

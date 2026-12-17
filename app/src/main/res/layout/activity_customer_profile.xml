@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBackProfile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textColor="@color/bpn_gold"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/textProfileName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/bpn_white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/textProfileEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/bpn_text_secondary"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnSavedAddresses"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Saved Delivery Addresses"
+        android:textColor="@color/bpn_white" />
+
+    <Button
+        android:id="@+id/btnFavoriteShops"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Favorite Shops"
+        android:textColor="@color/bpn_white" />
+
+    <Button
+        android:id="@+id/btnPaymentHistory"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Payment History"
+        android:textColor="@color/bpn_white" />
+
+    <Button
+        android:id="@+id/btnCustomerSettings"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Settings"
+        android:textColor="@color/bpn_white" />
+
+    <Button
+        android:id="@+id/btnHelpSupport"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Help &amp; Support"
+        android:textColor="@color/bpn_white" />
+
+    <Button
+        android:id="@+id/btnSignOutCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_button_gold"
+        android:text="Sign Out"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+</LinearLayout>

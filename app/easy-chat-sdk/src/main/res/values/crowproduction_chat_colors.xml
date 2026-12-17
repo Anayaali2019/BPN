@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="crowproduction_chat_color_primary">#0F766E</color>
+    <color name="crowproduction_chat_color_primary_dark">#0D5C56</color>
+    <color name="crowproduction_chat_color_secondary">#14B8A6</color>
+    <color name="crowproduction_chat_color_background">#F4F6F8</color>
+    <color name="crowproduction_chat_color_surface">#FFFFFF</color>
+    <color name="crowproduction_chat_color_toolbar">#0F766E</color>
+    <color name="crowproduction_chat_color_toolbar_text">#FFFFFF</color>
+
+    <color name="crowproduction_chat_color_incoming_bubble">#FFFFFF</color>
+    <color name="crowproduction_chat_color_incoming_text">#111827</color>
+    <color name="crowproduction_chat_color_incoming_timestamp">#6B7280</color>
+
+    <color name="crowproduction_chat_color_outgoing_bubble">#D9F9EC</color>
+    <color name="crowproduction_chat_color_outgoing_text">#0F172A</color>
+    <color name="crowproduction_chat_color_outgoing_timestamp">#475569</color>
+
+    <color name="crowproduction_chat_color_text_primary">#111827</color>
+    <color name="crowproduction_chat_color_text_secondary">#6B7280</color>
+    <color name="crowproduction_chat_color_icon_tint">#4B5563</color>
+    <color name="crowproduction_chat_color_divider">#E5E7EB</color>
+
+    <color name="crowproduction_chat_color_input_bg">#FFFFFF</color>
+    <color name="crowproduction_chat_color_input_border">#D1D5DB</color>
+    <color name="crowproduction_chat_color_date_pill_bg">#E2E8F0</color>
+    <color name="crowproduction_chat_color_date_pill_text">#334155</color>
+
+    <color name="crowproduction_chat_color_online">#16A34A</color>
+    <color name="crowproduction_chat_color_typing">#0F766E</color>
+    <color name="crowproduction_chat_color_unread_badge">#0F766E</color>
+    <color name="crowproduction_chat_color_unread_badge_text">#FFFFFF</color>
+
+    <color name="crowproduction_chat_color_receipt_sent">#94A3B8</color>
+    <color name="crowproduction_chat_color_receipt_delivered">#94A3B8</color>
+    <color name="crowproduction_chat_color_receipt_read">#2563EB</color>
+    <color name="crowproduction_chat_color_error">#DC2626</color>
+    <color name="crowproduction_chat_color_banner_bg">#ECFDF5</color>
+</resources>

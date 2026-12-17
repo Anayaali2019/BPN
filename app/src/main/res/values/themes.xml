@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BPN" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/bpn_gold</item>
+        <item name="colorPrimaryVariant">@color/bpn_gold_pressed</item>
+        <item name="colorOnPrimary">@color/bpn_background</item>
+        <item name="colorSecondary">@color/bpn_gold</item>
+        <item name="colorOnSecondary">@color/bpn_background</item>
+        <item name="android:windowBackground">@color/bpn_background</item>
+        <item name="android:statusBarColor">@color/bpn_background</item>
+        <item name="android:navigationBarColor">@color/bpn_background</item>
+        <item name="android:textColorPrimary">@color/bpn_white</item>
+        <item name="android:textColorSecondary">@color/bpn_text_secondary</item>
+    </style>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBackHelp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textColor="@color/bpn_gold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Help &amp; Support"
+        android:textColor="@color/bpn_white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_card_navy"
+        android:padding="16dp"
+        android:text="1. Upload PDF or Office documents.\n2. Receive shop quotations within 5 minutes.\n3. Transfer payment via bank transfer and upload receipt.\n4. Shops begin printing immediately after admin payment approval."
+        android:textColor="@color/bpn_text_secondary"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnReportSupportIssue"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_button_gold"
+        android:text="Report a Shop or Order Issue"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+</LinearLayout>

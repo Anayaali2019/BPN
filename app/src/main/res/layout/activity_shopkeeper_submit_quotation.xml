@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBackSubmitQuote"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textColor="@color/bpn_gold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Submit Shop Quotation"
+        android:textColor="@color/bpn_white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Total price is calculated server-side from your verified shop pricing matrix."
+        android:textColor="@color/bpn_text_secondary"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/editQuotationNotes"
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_input_navy"
+        android:gravity="top"
+        android:hint="Turnaround time, paper stock notes..."
+        android:padding="12dp"
+        android:textColor="@color/bpn_white"
+        android:textColorHint="@color/bpn_text_secondary" />
+
+    <ProgressBar
+        android:id="@+id/progressSubmitQuote"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="12dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnConfirmSubmitQuote"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_button_gold"
+        android:text="Send Quotation"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+</LinearLayout>

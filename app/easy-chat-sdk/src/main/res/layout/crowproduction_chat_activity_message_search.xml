@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/crowproduction_chat_root_message_search"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crowproduction_chat_color_background"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/crowproduction_chat_toolbar"
+        style="@style/crowproduction_chat_Style_Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/crowproduction_chat_ic_back"
+        app:title="@string/crowproduction_chat_string_search_messages" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_surface"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <EditText
+            android:id="@+id/crowproduction_chat_edit_search_messages"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:background="@drawable/crowproduction_chat_bg_input"
+            android:hint="@string/crowproduction_chat_string_search_messages"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/crowproduction_chat_color_text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/crowproduction_chat_btn_run_search"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Search" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/crowproduction_chat_recycler_search_results"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ProgressBar
+            android:id="@+id/crowproduction_chat_progress_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/crowproduction_chat_text_empty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/crowproduction_chat_string_empty_search"
+            android:textColor="@color/crowproduction_chat_color_text_secondary"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>

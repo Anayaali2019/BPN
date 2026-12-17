@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBackUploadReceipt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textColor="@color/bpn_gold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Upload Payment Receipt"
+        android:textColor="@color/bpn_white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/editBankName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_input_navy"
+        android:hint="Bank Name (e.g. HBL, Meezan Bank)"
+        android:padding="12dp"
+        android:textColor="@color/bpn_white"
+        android:textColorHint="@color/bpn_text_secondary" />
+
+    <EditText
+        android:id="@+id/editBankReference"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_input_navy"
+        android:hint="IBFT / Transaction Reference Number"
+        android:padding="12dp"
+        android:textColor="@color/bpn_white"
+        android:textColorHint="@color/bpn_text_secondary" />
+
+    <Button
+        android:id="@+id/btnPickReceiptImage"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Select Receipt Screenshot / PDF"
+        android:textColor="@color/bpn_gold" />
+
+    <TextView
+        android:id="@+id/textReceiptUploadStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="No receipt uploaded yet."
+        android:textColor="@color/bpn_text_secondary" />
+
+    <ProgressBar
+        android:id="@+id/progressReceiptSubmit"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="12dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnSubmitPaymentReceipt"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_button_gold"
+        android:enabled="false"
+        android:text="Submit for Admin Verification"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+</LinearLayout>

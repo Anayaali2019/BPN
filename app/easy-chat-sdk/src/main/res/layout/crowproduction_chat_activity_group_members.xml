@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/crowproduction_chat_root_group_members"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crowproduction_chat_color_background"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/crowproduction_chat_toolbar"
+        style="@style/crowproduction_chat_Style_Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/crowproduction_chat_ic_back"
+        app:title="@string/crowproduction_chat_string_group_members_title" />
+
+    <LinearLayout
+        android:id="@+id/crowproduction_chat_layout_add_member"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_surface"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <EditText
+            android:id="@+id/crowproduction_chat_edit_add_member_id"
+            android:layout_width="0dp"
+            android:layout_height="42dp"
+            android:layout_weight="1"
+            android:background="@drawable/crowproduction_chat_bg_input"
+            android:hint="Enter user ID to add"
+            android:inputType="text"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:textColor="@color/crowproduction_chat_color_text_primary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/crowproduction_chat_btn_add_member"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="Add" />
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/crowproduction_chat_recycler_members"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

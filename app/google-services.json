@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "133272635489",
+    "firebase_url": "https://bpnetwork-977bd-default-rtdb.firebaseio.com",
+    "project_id": "bpnetwork-977bd",
+    "storage_bucket": "bpnetwork-977bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133272635489:android:c9356f21a5559558808220",
+        "android_client_info": {
+          "package_name": "com.crownprodcutions.bpn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "133272635489-6lijd68u3hce1o24rgugp2tvvcs7lbd9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.crownprodcutions.bpn",
+            "certificate_hash": "15e3255a4d4bca4fa7e8257bc0e5a27d106aab67"
+          }
+        },
+        {
+          "client_id": "133272635489-uc5dn1uunjareittmkcil0heq8329d4m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf1bMUmRkeDt9eA_H_ne82HlzRBDY9p0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "133272635489-uc5dn1uunjareittmkcil0heq8329d4m.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

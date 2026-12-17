@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application>
+        <activity
+            android:name=".ui.ConversationListActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.PrivateChatActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.GroupChatActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.AdminChatActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.NewConversationActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.ContactDiscoveryActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.UserProfileActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.GroupInfoActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.GroupMembersActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.CreateGroupActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.MessageSearchActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.ChatSettingsActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.BlockedUsersActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.ForwardMessageActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.MessageInfoActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.StarredMessagesActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+        <activity
+            android:name=".ui.ArchivedConversationsActivity"
+            android:exported="false"
+            android:theme="@style/crowproduction_chat_Theme" />
+    </application>
+
+</manifest>

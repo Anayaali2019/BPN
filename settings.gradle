@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "BPNPrintingPlatform"
+include(":app")
+
+// External mandatory chat SDK module (place the supplied eASYchat-sdk module folder at root)
+if (file(":easy-chat-sdk").exists()) {
+    include(":easy-chat-sdk")
+}

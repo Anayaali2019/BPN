@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_action_search"
+        android:icon="@drawable/crowproduction_chat_ic_search"
+        android:title="@string/crowproduction_chat_string_search_messages"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_action_support"
+        android:icon="@drawable/crowproduction_chat_ic_support"
+        android:title="@string/crowproduction_chat_string_admin_support"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_action_starred"
+        android:title="@string/crowproduction_chat_string_starred_title"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_action_archived"
+        android:title="@string/crowproduction_chat_string_archived_title"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_action_settings"
+        android:title="@string/crowproduction_chat_string_settings_title"
+        app:showAsAction="never" />
+</menu>

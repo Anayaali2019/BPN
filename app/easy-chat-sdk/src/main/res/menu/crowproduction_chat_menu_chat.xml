@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_search"
+        android:icon="@drawable/crowproduction_chat_ic_search"
+        android:title="@string/crowproduction_chat_string_search_messages"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_info"
+        android:title="@string/crowproduction_chat_string_user_profile_title"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_mute"
+        android:title="@string/crowproduction_chat_string_mute"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_archive"
+        android:title="@string/crowproduction_chat_string_archive"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_clear"
+        android:title="@string/crowproduction_chat_string_clear_history"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_block"
+        android:title="@string/crowproduction_chat_string_block_user"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/crowproduction_chat_menu_chat_report"
+        android:title="@string/crowproduction_chat_string_report_user"
+        app:showAsAction="never" />
+</menu>

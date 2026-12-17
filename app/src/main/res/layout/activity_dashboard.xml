@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fillViewport="true"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:spacing="16dp">
+
+        <TextView
+            android:id="@+id/tv_welcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Bulk Printing Network dashboard"
+            android:textColor="#9BA7B4"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="24dp">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@mipmap/ic_launcher_round"
+                android:tint="#FFD700" />
+
+        </LinearLayout>
+
+        <GridView
+            android:id="@+id/gv_recent_prints"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="24dp"
+            android:horizontalSpacing="8dp"
+            android:verticalSpacing="8dp"
+            android:numColumns="2"
+            android:background="#1E2130" />
+
+        <Button
+            android:id="@+id/btn_upload_document"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Document"
+            android:background="#FFD700"
+            android:textColor="#0D1117"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/btn_view_pricing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Pricing"
+            android:background="#FFD700"
+            android:textColor="#0D1117"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btn_shop_directory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Shop Directory"
+            android:background="#FFD700"
+            android:textColor="#0D1117"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

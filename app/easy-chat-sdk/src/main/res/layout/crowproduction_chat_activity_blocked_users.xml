@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/crowproduction_chat_root_blocked_users"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crowproduction_chat_color_background"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/crowproduction_chat_toolbar"
+        style="@style/crowproduction_chat_Style_Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/crowproduction_chat_ic_back"
+        app:title="@string/crowproduction_chat_string_blocked_title" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/crowproduction_chat_recycler_blocked"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <ProgressBar
+            android:id="@+id/crowproduction_chat_progress_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/crowproduction_chat_text_empty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/crowproduction_chat_string_empty_blocked"
+            android:textColor="@color/crowproduction_chat_color_text_secondary"
+            android:visibility="gone" />
+    </FrameLayout>
+
+</LinearLayout>

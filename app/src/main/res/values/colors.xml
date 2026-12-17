@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bpn_background">#0D1117</color>
+    <color name="bpn_surface">#141B24</color>
+    <color name="bpn_surface_elevated">#1A2330</color>
+    <color name="bpn_border">#263142</color>
+    <color name="bpn_gold">#D5A63C</color>
+    <color name="bpn_gold_pressed">#B88D2B</color>
+    <color name="bpn_white">#FFFFFF</color>
+    <color name="bpn_text_secondary">#9BA7B8</color>
+    <color name="bpn_success">#22C55E</color>
+    <color name="bpn_error">#EF4444</color>
+    <color name="bpn_warning">#F59E0B</color>
+    <color name="light_gold">#E8C46A</color>
+    <color name="border_subtle">#303B49</color>
+
+    <!-- BPN Brand Colors -->
+    <color name="primary_gold">#D5A63C</color>
+    <color name="primary_background">#0D1117</color>
+    <color name="secondary_background">#161D27</color>
+    <color name="card_background">#1C2633</color>
+
+    <!-- Text Colors -->
+    <color name="primary_text">#FFFFFF</color>
+    <color name="secondary_text">#AAB4C3</color>
+    <color name="tertiary_text">#788596</color>
+
+    <!-- Additional UI Colors -->
+    <color name="accent_color">#E6B94F</color>
+    <color name="divider_color">#303B49</color>
+    <color name="success_color">#2ECC71</color>
+    <color name="error_color">#F05252</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

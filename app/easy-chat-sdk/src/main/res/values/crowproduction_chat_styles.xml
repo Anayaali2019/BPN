@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="crowproduction_chat_Theme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/crowproduction_chat_color_primary</item>
+        <item name="colorPrimaryVariant">@color/crowproduction_chat_color_primary_dark</item>
+        <item name="colorSecondary">@color/crowproduction_chat_color_secondary</item>
+        <item name="android:colorBackground">@color/crowproduction_chat_color_background</item>
+        <item name="android:statusBarColor">@color/crowproduction_chat_color_toolbar</item>
+    </style>
+
+    <style name="crowproduction_chat_Style_Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/crowproduction_chat_color_toolbar</item>
+        <item name="titleTextColor">@color/crowproduction_chat_color_toolbar_text</item>
+        <item name="subtitleTextColor">@color/crowproduction_chat_color_toolbar_text</item>
+    </style>
+
+    <style name="crowproduction_chat_Style_MessageText">
+        <item name="android:textSize">@dimen/crowproduction_chat_dimen_text_body</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+    </style>
+
+    <style name="crowproduction_chat_Style_TimestampText">
+        <item name="android:textSize">@dimen/crowproduction_chat_dimen_text_micro</item>
+    </style>
+</resources>

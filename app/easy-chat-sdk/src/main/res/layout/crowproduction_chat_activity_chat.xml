@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/crowproduction_chat_root_chat"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crowproduction_chat_color_background"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/crowproduction_chat_toolbar"
+        style="@style/crowproduction_chat_Style_Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:contentInsetStartWithNavigation="0dp"
+        app:navigationIcon="@drawable/crowproduction_chat_ic_back">
+
+        <LinearLayout
+            android:id="@+id/crowproduction_chat_toolbar_header_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingEnd="8dp">
+
+            <ImageView
+                android:id="@+id/crowproduction_chat_img_toolbar_avatar"
+                android:layout_width="@dimen/crowproduction_chat_dimen_avatar_small"
+                android:layout_height="@dimen/crowproduction_chat_dimen_avatar_small"
+                android:contentDescription="@string/crowproduction_chat_string_user_profile_title"
+                android:src="@drawable/crowproduction_chat_ic_default_avatar" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/crowproduction_chat_text_toolbar_title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:textColor="@color/crowproduction_chat_color_toolbar_text"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <ImageView
+                        android:id="@+id/crowproduction_chat_img_verified_badge"
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:layout_marginStart="4dp"
+                        android:contentDescription="@string/crowproduction_chat_string_admin_support"
+                        android:src="@drawable/crowproduction_chat_ic_verified"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/crowproduction_chat_text_toolbar_subtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/crowproduction_chat_color_toolbar_text"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <!-- Pinned Message Banner -->
+    <LinearLayout
+        android:id="@+id/crowproduction_chat_layout_pinned_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_banner_bg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:contentDescription="@string/crowproduction_chat_string_pinned_message"
+            android:src="@drawable/crowproduction_chat_ic_pin" />
+
+        <TextView
+            android:id="@+id/crowproduction_chat_text_pinned_preview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/crowproduction_chat_color_text_primary"
+            android:textSize="13sp" />
+
+        <ImageView
+            android:id="@+id/crowproduction_chat_btn_unpin"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/crowproduction_chat_string_unpin"
+            android:padding="2dp"
+            android:src="@drawable/crowproduction_chat_ic_close" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/crowproduction_chat_recycler_messages"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp" />
+
+        <ProgressBar
+            android:id="@+id/crowproduction_chat_progress_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/crowproduction_chat_layout_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/crowproduction_chat_text_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/crowproduction_chat_string_empty_messages"
+                android:textColor="@color/crowproduction_chat_color_text_secondary"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/crowproduction_chat_btn_retry"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/crowproduction_chat_string_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Typing Indicator Strip -->
+    <TextView
+        android:id="@+id/crowproduction_chat_text_typing"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="4dp"
+        android:text="@string/crowproduction_chat_string_typing"
+        android:textColor="@color/crowproduction_chat_color_typing"
+        android:textSize="12sp"
+        android:textStyle="italic"
+        android:visibility="gone" />
+
+    <!-- Reply / Edit Preview Bar -->
+    <LinearLayout
+        android:id="@+id/crowproduction_chat_layout_reply_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone">
+
+        <View
+            android:layout_width="3dp"
+            android:layout_height="36dp"
+            android:background="@color/crowproduction_chat_color_primary" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/crowproduction_chat_text_reply_bar_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/crowproduction_chat_color_primary"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/crowproduction_chat_text_reply_bar_body"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/crowproduction_chat_color_text_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/crowproduction_chat_btn_cancel_reply"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@string/crowproduction_chat_string_copy"
+            android:padding="4dp"
+            android:src="@drawable/crowproduction_chat_ic_close" />
+    </LinearLayout>
+
+    <!-- Read-only / Blocked Banner -->
+    <TextView
+        android:id="@+id/crowproduction_chat_text_readonly_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_surface"
+        android:gravity="center"
+        android:padding="14dp"
+        android:textColor="@color/crowproduction_chat_color_text_secondary"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <!-- Text & Emoji Only Composer -->
+    <LinearLayout
+        android:id="@+id/crowproduction_chat_layout_composer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_background"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <EditText
+            android:id="@+id/crowproduction_chat_edit_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/crowproduction_chat_bg_input"
+            android:hint="@string/crowproduction_chat_string_type_message"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLines="5"
+            android:minHeight="44dp"
+            android:paddingStart="16dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="10dp"
+            android:textColor="@color/crowproduction_chat_color_text_primary"
+            android:textColorHint="@color/crowproduction_chat_color_text_secondary"
+            android:textSize="15sp" />
+
+        <ImageButton
+            android:id="@+id/crowproduction_chat_btn_send"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/crowproduction_chat_bg_badge"
+            android:contentDescription="@string/crowproduction_chat_string_send"
+            android:padding="10dp"
+            android:src="@drawable/crowproduction_chat_ic_send" />
+    </LinearLayout>
+
+</LinearLayout>

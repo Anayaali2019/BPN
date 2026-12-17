@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBackDocUpload"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textColor="@color/bpn_gold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Upload Document"
+        android:textColor="@color/bpn_white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Supported formats: PDF, DOC, DOCX, PPT, PPTX. Page count is calculated securely by the server."
+        android:textColor="@color/bpn_text_secondary"
+        android:textSize="13sp" />
+
+    <Button
+        android:id="@+id/btnPickDocument"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Select Document File"
+        android:textColor="@color/bpn_gold"
+        android:textStyle="bold" />
+
+    <ProgressBar
+        android:id="@+id/progressDocUpload"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_marginTop="16dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/textUploadedDocInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_card_navy"
+        android:padding="16dp"
+        android:text="No file uploaded yet."
+        android:textColor="@color/bpn_white" />
+
+    <Button
+        android:id="@+id/btnDocContinue"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_button_gold"
+        android:enabled="false"
+        android:text="@string/btn_next"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+</LinearLayout>

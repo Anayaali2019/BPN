@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBackTracking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="@color/bpn_gold" />
+
+        <TextView
+            android:id="@+id/textTrackOrderTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Order Tracking"
+            android:textColor="@color/bpn_white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textTrackOrderTimeline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card_navy"
+            android:padding="16dp"
+            android:textColor="@color/bpn_white"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnTrackOpenQuotations"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_card_navy"
+            android:text="View / Select Quotations"
+            android:textColor="@color/bpn_gold" />
+
+        <Button
+            android:id="@+id/btnTrackPayOrder"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_button_gold"
+            android:text="Payment Instructions &amp; Receipt"
+            android:textColor="@color/bpn_background"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnTrackChatShop"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_card_navy"
+            android:text="Chat with Shop (eASYchat)"
+            android:textColor="@color/bpn_white" />
+
+        <Button
+            android:id="@+id/btnTrackReceiptDetails"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_card_navy"
+            android:text="Order Receipt &amp; Details"
+            android:textColor="@color/bpn_white" />
+
+        <Button
+            android:id="@+id/btnTrackReviewOrder"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_card_navy"
+            android:text="Leave Review (Completed Orders)"
+            android:textColor="@color/bpn_gold" />
+    </LinearLayout>
+</ScrollView>

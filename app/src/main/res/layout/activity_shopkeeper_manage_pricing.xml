@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBackManagePricing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back"
+            android:textColor="@color/bpn_gold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="Manage Shop Pricing"
+            android:textColor="@color/bpn_white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editPriceA4SglBw"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="a4-sgl-blackandwhite (PKR)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editPriceA4SglColor"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="a4-sgl-colour (PKR)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editPriceA4DblBw"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="a4-dbl-blackandwhite (PKR)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editPriceBinding"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Binding Charge (PKR)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editPriceDelivery"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Delivery Charge (PKR)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <Button
+            android:id="@+id/btnSaveShopPricing"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_button_gold"
+            android:text="Save Pricing Keys"
+            android:textColor="@color/bpn_background"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

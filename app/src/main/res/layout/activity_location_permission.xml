@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nearby Print Shops"
+        android:textColor="@color/bpn_white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Allow location access to sort print shops by distance, or continue with manual city search."
+        android:textColor="@color/bpn_text_secondary"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnAllowLocation"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_button_gold"
+        android:text="Allow Location Access"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnSkipLocation"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_card_navy"
+        android:text="Search Manually Instead"
+        android:textColor="@color/bpn_white" />
+</LinearLayout>

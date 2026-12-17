@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".BpnApplication"
+        android:allowBackup="false"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BPN">
+
+        <!-- Resolve Firebase Analytics and AdMob manifest conflict -->
+        <property
+            android:name="android.adservices.AD_SERVICES_CONFIG"
+            android:resource="@xml/gma_ad_services_config"
+            tools:replace="android:resource" />
+
+        <!-- AdMob Test App ID -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admob_test_app_id" />
+
+        <!-- File Provider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- Firebase Messaging -->
+        <service
+            android:name=".notifications.BpnFirebaseMessagingService"
+            android:exported="false">
+
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- Group A: Launch, Auth & Onboarding -->
+        <activity android:name=".activities.SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".activities.OnboardingWelcomeActivity" android:exported="false" />
+        <activity android:name=".activities.LoginActivity" android:exported="false" />
+        <activity android:name=".activities.RoleSelectionActivity" android:exported="false" />
+        <activity android:name=".activities.CustomerRegistrationActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperRegistrationActivity" android:exported="false" />
+        <activity android:name=".activities.AccountStatusActivity" android:exported="false" />
+        <activity android:name=".activities.LocationPermissionActivity" android:exported="false" />
+
+        <!-- Group B: Customer Dashboard & Profile -->
+        <activity android:name=".activities.CustomerDashboardActivity" android:exported="false" />
+        <activity android:name=".activities.CustomerProfileActivity" android:exported="false" />
+        <activity android:name=".activities.CustomerSavedAddressesActivity" android:exported="false" />
+        <activity android:name=".activities.CustomerFavoritesActivity" android:exported="false" />
+        <activity android:name=".activities.CustomerSettingsActivity" android:exported="false" />
+        <activity android:name=".activities.CustomerHelpSupportActivity" android:exported="false" />
+
+        <!-- Group C: Shop Discovery & Details -->
+        <activity android:name=".activities.ShopDiscoveryActivity" android:exported="false" />
+        <activity android:name=".activities.NearbyShopsMapActivity" android:exported="false" />
+        <activity android:name=".activities.ShopFilterActivity" android:exported="false" />
+        <activity android:name=".activities.ShopDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.ShopPricingTableActivity" android:exported="false" />
+        <activity android:name=".activities.ShopReviewsActivity" android:exported="false" />
+
+        <!-- Group D: Printing & Photocopying Order Flow -->
+        <activity android:name=".activities.ServiceConfigurationActivity" android:exported="false" />
+        <activity android:name=".activities.DocumentUploadActivity" android:exported="false" />
+        <activity android:name=".activities.DocumentPreviewActivity" android:exported="false" />
+        <activity android:name=".activities.PrintOptionsActivity" android:exported="false" />
+        <activity android:name=".activities.FinishingOptionsActivity" android:exported="false" />
+        <activity android:name=".activities.DeliverySelectionActivity" android:exported="false" />
+        <activity android:name=".activities.OrderSummaryActivity" android:exported="false" />
+        <activity android:name=".activities.OrderSubmissionSuccessActivity" android:exported="false" />
+
+        <!-- Group E: Quotations, Bidding & Payments -->
+        <activity android:name=".activities.QuotationBiddingListActivity" android:exported="false" />
+        <activity android:name=".activities.QuotationComparisonActivity" android:exported="false" />
+        <activity android:name=".activities.QuotationDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.PaymentInstructionsActivity" android:exported="false" />
+        <activity android:name=".activities.PaymentReceiptUploadActivity" android:exported="false" />
+        <activity android:name=".activities.PaymentVerificationStatusActivity" android:exported="false" />
+        <activity android:name=".activities.PaymentHistoryActivity" android:exported="false" />
+
+        <!-- Group F: Order Tracking, Reviews & Disputes -->
+        <activity android:name=".activities.CustomerOrdersListActivity" android:exported="false" />
+        <activity android:name=".activities.OrderTrackingActivity" android:exported="false" />
+        <activity android:name=".activities.OrderReceiptDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.SubmitReviewActivity" android:exported="false" />
+        <activity android:name=".activities.ReportIssueActivity" android:exported="false" />
+        <activity android:name=".activities.ChatLaunchActivity" android:exported="false" />
+
+        <!-- Group G: Shopkeeper Dashboard & Management -->
+        <activity android:name=".activities.ShopkeeperDashboardActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperIncomingJobsActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperJobDetailsActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperSubmitQuotationActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperActiveOrdersActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperOrderFulfillmentActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperCompletedOrdersActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperEditProfileActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperManagePricingActivity" android:exported="false" />
+        <activity android:name=".activities.ShopkeeperReviewsActivity" android:exported="false" />
+
+        <!-- Group H: Notifications & Shared Utilities -->
+        <activity android:name=".activities.NotificationsListActivity" android:exported="false" />
+        <activity android:name=".activities.NotificationSettingsActivity" android:exported="false" />
+        <activity android:name=".activities.WebPolicyViewerActivity" android:exported="false" />
+
+    </application>
+</manifest>

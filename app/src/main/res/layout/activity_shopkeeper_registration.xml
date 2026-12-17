@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shopkeeper Registration"
+            android:textColor="@color/bpn_white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/editShopName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Shop Name"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editOwnerName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Owner Full Name"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editShopPhone"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Contact Phone"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editShopAddress"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Shop Address &amp; City"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <EditText
+            android:id="@+id/editShopHours"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Working Hours (e.g. 09:00 - 21:00)"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <CheckBox
+            android:id="@+id/checkServicePrint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:checked="true"
+            android:text="PRINT Service"
+            android:textColor="@color/bpn_white" />
+
+        <CheckBox
+            android:id="@+id/checkServicePhotocopy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="PHOTOCOPY Service"
+            android:textColor="@color/bpn_white" />
+
+        <CheckBox
+            android:id="@+id/checkDeliveryAvailable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Delivery Available"
+            android:textColor="@color/bpn_white" />
+
+        <EditText
+            android:id="@+id/editDeliveryCharge"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_input_navy"
+            android:hint="Delivery Charge (PKR)"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:textColor="@color/bpn_white"
+            android:textColorHint="@color/bpn_text_secondary" />
+
+        <Button
+            android:id="@+id/btnUseCurrentLocation"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card_navy"
+            android:text="Capture Shop GPS Coordinates"
+            android:textColor="@color/bpn_gold" />
+
+        <TextView
+            android:id="@+id/textCapturedCoords"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Coordinates not captured yet"
+            android:textColor="@color/bpn_text_secondary"
+            android:textSize="12sp" />
+
+        <ProgressBar
+            android:id="@+id/progressShopReg"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginTop="12dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnSubmitShopRegistration"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_button_gold"
+            android:text="Submit Shop for Approval"
+            android:textColor="@color/bpn_background"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

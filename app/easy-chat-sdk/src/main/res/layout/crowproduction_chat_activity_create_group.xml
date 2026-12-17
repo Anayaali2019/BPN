@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/crowproduction_chat_root_create_group"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crowproduction_chat_color_background"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/crowproduction_chat_toolbar"
+        style="@style/crowproduction_chat_Style_Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/crowproduction_chat_ic_back"
+        app:title="@string/crowproduction_chat_string_create_group" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/crowproduction_chat_color_surface"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/crowproduction_chat_edit_group_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Group Name *"
+            android:inputType="textCapWords"
+            android:textColor="@color/crowproduction_chat_color_text_primary" />
+
+        <EditText
+            android:id="@+id/crowproduction_chat_edit_group_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Description (optional)"
+            android:inputType="textMultiLine"
+            android:textColor="@color/crowproduction_chat_color_text_primary" />
+
+        <EditText
+            android:id="@+id/crowproduction_chat_edit_group_photo_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="Group Image URL (optional)"
+            android:inputType="textUri"
+            android:textColor="@color/crowproduction_chat_color_text_primary" />
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/crowproduction_chat_switch_announcement_only"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Announcement group (only admins can post)"
+            android:textColor="@color/crowproduction_chat_color_text_primary" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="Select Members"
+        android:textColor="@color/crowproduction_chat_color_text_secondary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/crowproduction_chat_recycler_select_members"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/crowproduction_chat_btn_create_group_submit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        android:text="@string/crowproduction_chat_string_create_group" />
+
+</LinearLayout>

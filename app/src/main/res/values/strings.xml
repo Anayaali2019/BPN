@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BPN Print</string>
+    <string name="google_web_client_id">REPLACE_WITH_FIREBASE_WEB_CLIENT_ID</string>
+    <string name="admob_test_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_submit">Submit</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_retry">Retry</string>
+    <string name="service_print">PRINT</string>
+    <string name="service_photocopy">PHOTO COPY</string>
+    <string name="msg_loading">Loading...</string>
+    <string name="msg_empty_list">Nothing to display yet.</string>
+    <string name="msg_network_error">Unable to connect to BPN servers. Please try again.</string>
+    <string name="msg_easychat_missing">eASYchat SDK module (:eASYchat-sdk) is required for live chat. Attach the library module to enable chat.</string>
+</resources>

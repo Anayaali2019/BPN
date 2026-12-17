@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bpn_background"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/btnBackFilter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Back"
+        android:textColor="@color/bpn_gold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="Filter Print Shops"
+        android:textColor="@color/bpn_white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/radioServiceFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <RadioButton
+            android:id="@+id/radioAllServices"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="All Services"
+            android:textColor="@color/bpn_white" />
+
+        <RadioButton
+            android:id="@+id/radioPrintOnly"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PRINT Only"
+            android:textColor="@color/bpn_white" />
+
+        <RadioButton
+            android:id="@+id/radioPhotocopyOnly"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PHOTOCOPY Only"
+            android:textColor="@color/bpn_white" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnApplyShopFilter"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_button_gold"
+        android:text="Apply Filters"
+        android:textColor="@color/bpn_background"
+        android:textStyle="bold" />
+</LinearLayout>

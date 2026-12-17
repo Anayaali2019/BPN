@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/crowproduction_chat_root_conversations"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crowproduction_chat_color_background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/crowproduction_chat_toolbar"
+            style="@style/crowproduction_chat_Style_Toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@drawable/crowproduction_chat_ic_back"
+            app:title="@string/crowproduction_chat_string_chats_title" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/crowproduction_chat_color_surface"
+            android:padding="@dimen/crowproduction_chat_dimen_spacing_sm">
+
+            <EditText
+                android:id="@+id/crowproduction_chat_edit_search_chats"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="@drawable/crowproduction_chat_bg_input"
+                android:drawableStart="@drawable/crowproduction_chat_ic_search"
+                android:drawablePadding="8dp"
+                android:drawableTint="@color/crowproduction_chat_color_icon_tint"
+                android:hint="@string/crowproduction_chat_string_search_chats"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:textColor="@color/crowproduction_chat_color_text_primary"
+                android:textColorHint="@color/crowproduction_chat_color_text_secondary"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/crowproduction_chat_recycler_conversations"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="80dp" />
+
+        <ProgressBar
+            android:id="@+id/crowproduction_chat_progress_loading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/crowproduction_chat_layout_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/crowproduction_chat_text_empty"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/crowproduction_chat_string_empty_chats"
+                android:textColor="@color/crowproduction_chat_color_text_secondary"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/crowproduction_chat_btn_retry"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/crowproduction_chat_string_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/crowproduction_chat_fab_new_chat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:contentDescription="@string/crowproduction_chat_string_new_conversation"
+        app:backgroundTint="@color/crowproduction_chat_color_primary"
+        app:srcCompat="@drawable/crowproduction_chat_ic_add"
+        app:tint="@color/crowproduction_chat_color_toolbar_text" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
